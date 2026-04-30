@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TechBloom — Digital · Web · Innovation</title>
+  <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;600;700&family=Nunito:ital,wght@0,300;0,400;0,600;1,300&family=Syne:wght@400;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="cursor" id="cursor"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+<canvas id="particles"></canvas>
+
+<!-- ===== NAV ===== -->
+<nav>
+  <a href="#" class="nav-logo">
+    <div class="nav-logo-icon">
+      <svg width="38" height="38" viewBox="0 0 85 85" fill="none">
+        <ellipse cx="42" cy="28" rx="8" ry="14" fill="#34d399" opacity="0.85" transform="rotate(0 42 42)"/>
+        <ellipse cx="42" cy="28" rx="8" ry="14" fill="#34d399" opacity="0.7" transform="rotate(60 42 42)"/>
+        <ellipse cx="42" cy="28" rx="8" ry="14" fill="#34d399" opacity="0.7" transform="rotate(120 42 42)"/>
+        <ellipse cx="42" cy="28" rx="8" ry="14" fill="#34d399" opacity="0.85" transform="rotate(180 42 42)"/>
+        <ellipse cx="42" cy="28" rx="8" ry="14" fill="#34d399" opacity="0.7" transform="rotate(240 42 42)"/>
+        <ellipse cx="42" cy="28" rx="8" ry="14" fill="#34d399" opacity="0.7" transform="rotate(300 42 42)"/>
+        <circle cx="42" cy="42" r="13" fill="#065f46"/>
+        <circle cx="42" cy="42" r="4" fill="#34d399"/>
+      </svg>
+    </div>
+    <div class="nav-logo-text"><span>Tech</span><span>Bloom</span></div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#services">Services</a></li>
+    <li><a href="#about">À propos</a></li>
+    <li><a href="#process">Processus</a></li>
+    <li><a href="#team">Équipe</a></li>
+    <li><a href="#contact" class="nav-cta">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- ===== HERO ===== -->
+<section class="hero" id="home">
+  <div class="hero-bg-grid"></div>
+  <div class="hero-glow"></div>
+  <div class="hero-content">
+    <div class="hero-badge">🌱 Startup Tech — ivoirienne</div>
+    <h1 class="hero-title">
+      <span class="line1">Nous Construisons</span>
+      <span class="line2">Le Digital de Demain</span>
+    </h1>
+    <p class="hero-subtitle">
+      Sites web, applications multiplateformes, logiciels sur mesure, intelligence artificielle et cybersécurité — TechBloom transforme vos idées en solutions numériques innovantes.
+    </p>
+    <div class="hero-buttons">
+      <a href="#services" class="btn-primary">Nos Services</a>
+      <a href="#contact" class="btn-secondary">Démarrer un Projet</a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat">
+        <div class="stat-number">5</div>
+        <div class="stat-label">Experts</div>
+      </div>
+      <div class="stat">
+        <div class="stat-number">6</div>
+        <div class="stat-label">Services</div>
+      </div>
+      <div class="stat">
+        <div class="stat-number">100%</div>
+        <div class="stat-label">Passion</div>
+      </div>
+    </div>
+  </div>
+  <div class="scroll-indicator">
+    <div class="scroll-mouse"><div class="scroll-wheel"></div></div>
+    <span>Défiler</span>
+  </div>
+</section>
+
+<!-- ===== SERVICES ===== -->
+<section id="services">
+  <div class="services-header reveal">
+    <div class="section-label">Ce que nous faisons</div>
+    <h2 class="section-title">Nos Services</h2>
+    <p class="section-subtitle">Des solutions digitales complètes, de la conception à la livraison, adaptées à chaque besoin.</p>
+  </div>
+  <div class="services-grid">
+    <div class="service-card reveal reveal-d1">
+      <div class="service-icon">🌐</div>
+      <div class="service-name">Sites Web</div>
+      <p class="service-desc">Création de sites vitrines, e-commerce et portails web professionnels, modernes et optimisés SEO.</p>
+      <div class="service-tags">
+        <span class="service-tag">HTML/CSS</span>
+        <span class="service-tag">React</span>
+        <span class="service-tag">SEO</span>
+      </div>
+    </div>
+    <div class="service-card reveal reveal-d2">
+      <div class="service-icon">📱</div>
+      <div class="service-name">Applications Mobile</div>
+      <p class="service-desc">Développement d'applications multiplateformes iOS & Android, performantes et intuitives.</p>
+      <div class="service-tags">
+        <span class="service-tag">Flutter</span>
+        <span class="service-tag">React Native</span>
+        <span class="service-tag">iOS/Android</span>
+      </div>
+    </div>
+    <div class="service-card reveal reveal-d3">
+      <div class="service-icon">💻</div>
+      <div class="service-name">Logiciels sur Mesure</div>
+      <p class="service-desc">Conception et développement de logiciels métiers adaptés aux besoins spécifiques de votre entreprise.</p>
+      <div class="service-tags">
+        <span class="service-tag">Python</span>
+        <span class="service-tag">Java</span>
+        <span class="service-tag">Desktop</span>
+      </div>
+    </div>
+    <div class="service-card reveal reveal-d1">
+      <div class="service-icon">🤖</div>
+      <div class="service-name">Intelligence Artificielle</div>
+      <p class="service-desc">Intégration de solutions IA, chatbots intelligents, automatisation et analyse prédictive des données.</p>
+      <div class="service-tags">
+        <span class="service-tag">Machine Learning</span>
+        <span class="service-tag">NLP</span>
+        <span class="service-tag">API IA</span>
+      </div>
+    </div>
+    <div class="service-card reveal reveal-d2">
+      <div class="service-icon">🔒</div>
+      <div class="service-name">Cybersécurité</div>
+      <p class="service-desc">Audit de sécurité, tests de pénétration, protection des données et mise en conformité de vos systèmes.</p>
+      <div class="service-tags">
+        <span class="service-tag">Pentest</span>
+        <span class="service-tag">Audit</span>
+        <span class="service-tag">RGPD</span>
+      </div>
+    </div>
+    <div class="service-card reveal reveal-d3">
+      <div class="service-icon">☁️</div>
+      <div class="service-name">Cloud & DevOps</div>
+      <p class="service-desc">Déploiement cloud, configuration de serveurs, intégration continue et gestion d'infrastructure.</p>
+      <div class="service-tags">
+        <span class="service-tag">AWS</span>
+        <span class="service-tag">Docker</span>
+        <span class="service-tag">CI/CD</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ABOUT ===== -->
+<section id="about">
+  <div class="about-inner">
+    <div class="about-visual reveal">
+      <div class="about-flower">
+        <svg class="petal-anim" viewBox="0 0 320 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <ellipse cx="160" cy="90" rx="28" ry="70" fill="url(#pg1)" opacity="0.5"/>
+          <ellipse cx="160" cy="90" rx="28" ry="70" fill="url(#pg1)" opacity="0.45" transform="rotate(60 160 160)"/>
+          <ellipse cx="160" cy="90" rx="28" ry="70" fill="url(#pg1)" opacity="0.45" transform="rotate(120 160 160)"/>
+          <ellipse cx="160" cy="90" rx="28" ry="70" fill="url(#pg1)" opacity="0.5" transform="rotate(180 160 160)"/>
+          <ellipse cx="160" cy="90" rx="28" ry="70" fill="url(#pg1)" opacity="0.45" transform="rotate(240 160 160)"/>
+          <ellipse cx="160" cy="90" rx="28" ry="70" fill="url(#pg1)" opacity="0.45" transform="rotate(300 160 160)"/>
+          <!-- Circuit lines -->
+          <circle cx="160" cy="160" r="120" stroke="rgba(52,211,153,0.12)" stroke-width="1" stroke-dasharray="4 8"/>
+          <circle cx="160" cy="160" r="80" stroke="rgba(52,211,153,0.1)" stroke-width="1" stroke-dasharray="2 6"/>
+          <defs>
+            <linearGradient id="pg1" x1="160" y1="90" x2="160" y2="230" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#6ee7b7"/>
+              <stop offset="100%" stop-color="#065f46" stop-opacity="0.3"/>
+            </linearGradient>
+          </defs>
+        </svg>
+        <div class="about-circle">
+          <div class="about-circle-text">5</div>
+          <div class="about-circle-sub">ingenieur</div>
+        </div>
+        <div class="about-floating about-floating-1">
+          <div class="floating-title">🎓 Génie Logiciel</div>
+          <div class="floating-sub">diplômé</div>
+        </div>
+        <div class="about-floating about-floating-2">
+          <div class="floating-title">🚀 Fondée en 2025</div>
+          <div class="floating-sub">Abidjan, Côte d'Ivoire</div>
+        </div>
+      </div>
+    </div>
+    <div class="about-text reveal">
+      <div class="section-label">Notre Histoire</div>
+      <h2 class="section-title">Une équipe passionnée, une vision claire</h2>
+      <p class="section-subtitle">Nous sommes 5 étudiants en Génie Logiciel — 2 filles et 3 garçons — unis par une même passion : créer des solutions technologiques innovantes qui transforment le quotidien.</p>
+      <div class="about-values">
+        <div class="about-value">
+          <div class="about-value-dot"></div>
+          <div class="about-value-text"><strong>Innovation constante</strong> — Nous explorons les dernières technologies pour offrir des solutions avant-gardistes.</div>
+        </div>
+        <div class="about-value">
+          <div class="about-value-dot"></div>
+          <div class="about-value-text"><strong>Excellence technique</strong> — Code propre, architecture solide, et performances optimales à chaque projet.</div>
+        </div>
+        <div class="about-value">
+          <div class="about-value-dot"></div>
+          <div class="about-value-text"><strong>Collaboration humaine</strong> — Nous travaillons main dans la main avec nos clients pour comprendre chaque besoin.</div>
+        </div>
+        <div class="about-value">
+          <div class="about-value-dot"></div>
+          <div class="about-value-text"><strong>Impact local & global</strong> — Contribuer au développement numérique de l'Afrique et au-delà.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PROCESS ===== -->
+<section id="process">
+  <div class="process-header reveal">
+    <div class="section-label">Comment on travaille</div>
+    <h2 class="section-title">Notre Processus</h2>
+    <p class="section-subtitle">Une méthode structurée pour garantir la réussite de chaque projet, de l'idée à la livraison.</p>
+  </div>
+  <div class="process-steps">
+    <div class="process-step reveal reveal-d1">
+      <div class="step-number">01</div>
+      <div class="step-title">Découverte</div>
+      <p class="step-desc">Analyse de vos besoins, objectifs et contraintes pour cadrer le projet.</p>
+    </div>
+    <div class="process-step reveal reveal-d2">
+      <div class="step-number">02</div>
+      <div class="step-title">Conception</div>
+      <p class="step-desc">Maquettes, architecture technique et validation avant développement.</p>
+    </div>
+    <div class="process-step reveal reveal-d3">
+      <div class="step-number">03</div>
+      <div class="step-title">Développement</div>
+      <p class="step-desc">Développement agile avec livraisons itératives et points réguliers.</p>
+    </div>
+    <div class="process-step reveal reveal-d4">
+      <div class="step-number">04</div>
+      <div class="step-title">Livraison</div>
+      <p class="step-desc">Tests, déploiement, formation et support post-lancement inclus.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== TEAM ===== -->
+<section id="team">
+  <div class="team-header reveal">
+    <div class="section-label">Les Fondateurs</div>
+    <h2 class="section-title">Notre Équipe</h2>
+    <p class="section-subtitle">5 talents complémentaires, une seule ambition : créer des solutions digitales d'excellence.</p>
+  </div>
+  <div class="team-grid">
+    <div class="team-card reveal reveal-d1">
+      <div class="team-avatar" style="background: linear-gradient(135deg,#065f46,#34d399); color:white;">K</div>
+      <div class="team-name">LAEL JEAN CHARLE</div>
+      <div class="team-role">CEO & Dev Full Stack</div>
+      <div class="team-spec">Architecture & Leadership</div>
+    </div>
+    <div class="team-card reveal reveal-d2">
+      <div class="team-avatar" style="background: linear-gradient(135deg,#1e3a5f,#60a5fa); color:white;">A</div>
+      <div class="team-name">ADONIS KOUAKOU</div>
+      <div class="team-role">Dev Mobile</div>
+      <div class="team-spec">Flutter & React Native</div>
+    </div>
+    <div class="team-card reveal reveal-d3">
+      <div class="team-avatar" style="background: linear-gradient(135deg,#4c1d95,#a78bfa); color:white;">S</div>
+      <div class="team-name">BIAGOU MARC</div>
+      <div class="team-role"> dev web & IA </div>
+      <div class="team-spec">Data science & Automatisation</div>
+    </div>
+    <div class="team-card reveal reveal-d2">
+      <div class="team-avatar" style="background: linear-gradient(135deg,#7c2d12,#fb923c); color:white;">M</div>
+      <div class="team-name">KETYA</div>
+      <div class="team-role">Cybersécurité</div>
+      <div class="team-spec">Pentest & Audit</div>
+    </div>
+    <div class="team-card reveal reveal-d3">
+      <div class="team-avatar" style="background: linear-gradient(135deg,#831843,#f472b6); color:white;">F</div>
+      <div class="team-name">REGINA</div>
+      <div class="team-role">UI/UX Designer</div>
+      <div class="team-spec">Design </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== WHY US ===== -->
+<section id="why">
+  <div class="why-inner">
+    <div class="reveal">
+      <div class="section-label">Pourquoi nous choisir</div>
+      <h2 class="section-title">Des avantages concrets</h2>
+      <p class="section-subtitle">Nous combinons expertise technique, créativité et proximité client pour livrer des projets qui dépassent les attentes.</p>
+      <br/>
+      <a href="#contact" class="btn-primary" style="display:inline-block; text-decoration:none;">Parlons de votre projet →</a>
+    </div>
+    <div class="why-cards reveal">
+      <div class="why-card">
+        <div class="why-icon">⚡</div>
+        <div class="why-title">Livraison Rapide</div>
+        <div class="why-desc">Méthode agile pour des délais courts et des résultats rapides.</div>
+      </div>
+      <div class="why-card">
+        <div class="why-icon">💰</div>
+        <div class="why-title">Prix Compétitifs</div>
+        <div class="why-desc">Des tarifs accessibles sans compromis sur la qualité.</div>
+      </div>
+      <div class="why-card">
+        <div class="why-icon">🎯</div>
+        <div class="why-title">Sur Mesure</div>
+        <div class="why-desc">Chaque solution est pensée et créée pour votre contexte unique.</div>
+      </div>
+      <div class="why-card">
+        <div class="why-icon">🤝</div>
+        <div class="why-title">Support Continu</div>
+        <div class="why-desc">Accompagnement et maintenance après la livraison de votre projet.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section id="contact">
+  <div class="contact-inner">
+    <div class="reveal">
+      <div class="section-label">Travaillons ensemble</div>
+      <h2 class="section-title">Démarrez votre Projet</h2>
+      <p class="section-subtitle">Décrivez-nous votre idée et nous vous recontacterons sous 24h avec une proposition.</p>
+    </div>
+    <br/><br/>
+    <form class="contact-form reveal" onsubmit="handleSubmit(event)">
+      <div class="form-row">
+        <div class="form-group">
+          <label class="form-label">Votre Nom</label>
+          <input type="text" class="form-input" placeholder="John Doe" required/>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Email</label>
+          <input type="email" class="form-input" placeholder="john@example.com" required/>
+        </div>
+      </div>
+      <div class="form-group">
+        <label class="form-label">Service souhaité</label>
+        <select class="form-select">
+          <option value="">Choisir un service...</option>
+          <option>Site Web / Site Vitrine</option>
+          <option>Application Mobile</option>
+          <option>Logiciel sur Mesure</option>
+          <option>Intelligence Artificielle</option>
+          <option>Cybersécurité</option>
+          <option>Cloud & DevOps</option>
+          <option>Autre / Plusieurs services</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label class="form-label">Décrivez votre projet</label>
+        <textarea class="form-textarea" placeholder="Parlez-nous de votre projet, vos objectifs, votre budget estimé..."></textarea>
+      </div>
+      <div class="form-submit">
+        <button type="submit" class="btn-primary">Envoyer ma Demande 🚀</button>
+      </div>
+    </form>
+    <div class="contact-info reveal">
+      <div class="contact-item">
+        <div class="contact-item-icon">📧</div>
+        <span>contact@techbloom.ci</span>
+      </div>
+      <div class="contact-item">
+        <div class="contact-item-icon">📱</div>
+        <span>+225 0748323363</span>
+      </div>
+      <div class="contact-item">
+        <div class="contact-item-icon">📍</div>
+        <span>Abidjan, Côte d'Ivoire</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+  <div class="footer-inner">
+    <div>
+      <a href="#" class="nav-logo" style="text-decoration:none; display:flex; align-items:center; gap:12px;">
+        <svg width="36" height="36" viewBox="0 0 85 85" fill="none">
+          <ellipse cx="42" cy="28" rx="8" ry="14" fill="#34d399" opacity="0.85" transform="rotate(0 42 42)"/>
+          <ellipse cx="42" cy="28" rx="8" ry="14" fill="#34d399" opacity="0.7" transform="rotate(60 42 42)"/>
+          <ellipse cx="42" cy="28" rx="8" ry="14" fill="#34d399" opacity="0.7" transform="rotate(120 42 42)"/>
+          <ellipse cx="42" cy="28" rx="8" ry="14" fill="#34d399" opacity="0.85" transform="rotate(180 42 42)"/>
+          <ellipse cx="42" cy="28" rx="8" ry="14" fill="#34d399" opacity="0.7" transform="rotate(240 42 42)"/>
+          <ellipse cx="42" cy="28" rx="8" ry="14" fill="#34d399" opacity="0.7" transform="rotate(300 42 42)"/>
+          <circle cx="42" cy="42" r="13" fill="#065f46"/>
+          <circle cx="42" cy="42" r="4" fill="#34d399"/>
+        </svg>
+        <div class="nav-logo-text"><span>Tech</span><span>Bloom</span></div>
+      </a>
+      <p class="footer-tagline">Transformons vos idées en solutions numériques innovantes.</p>
+    </div>
+    <div class="footer-links">
+      <div class="footer-link-title">Services</div>
+      <a href="#services">Sites Web</a>
+      <a href="#services">Applications Mobile</a>
+      <a href="#services">Intelligence Artificielle</a>
+      <a href="#services">Cybersécurité</a>
+    </div>
+    <div class="footer-links">
+      <div class="footer-link-title">Entreprise</div>
+      <a href="#about">À propos</a>
+      <a href="#team">Équipe</a>
+      <a href="#process">Notre Processus</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <div class="footer-links">
+      <div class="footer-link-title">Suivez-nous</div>
+      <a href="#">LinkedIn</a>
+      <a href="#">GitHub</a>
+      <a href="#">Twitter / X</a>
+      <a href="#">Instagram</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 TechBloom. Tous droits réservés.</span>
+    <span>Fait avec <span class="footer-heart">♥</span> à Abidjan, Côte d'Ivoire</span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
